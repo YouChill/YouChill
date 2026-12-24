@@ -4,18 +4,18 @@
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="24" y="36" font-size="17" font-weight="600" fill="#58a6ff">Most Used Languages</text>
     <rect x="24" y="52" width="252" height="8" rx="4" fill="#21262d"/>
-    <rect x="24.00" y="52" width="119.80" height="8" fill="#f1e05a"><title>JavaScript</title></rect>
-    <rect x="143.80" y="52" width="62.56" height="8" fill="#3178c6"><title>TypeScript</title></rect>
-    <rect x="206.36" y="52" width="28.58" height="8" fill="#336790"><title>PLpgSQL</title></rect>
-    <rect x="234.94" y="52" width="12.11" height="8" fill="#3572A5"><title>Python</title></rect>
-    <rect x="247.05" y="52" width="11.04" height="8" fill="#e34c26"><title>HTML</title></rect>
-    <rect x="258.09" y="52" width="7.54" height="8" fill="#7355dd"><title>C#</title></rect>
-    <rect x="265.62" y="52" width="5.31" height="8" fill="#89e051"><title>Shell</title></rect>
-    <rect x="270.93" y="52" width="5.03" height="8" fill="#663399"><title>CSS</title></rect>
+    <rect x="24.00" y="52" width="119.49" height="8" fill="#f1e05a"><title>JavaScript</title></rect>
+    <rect x="143.49" y="52" width="63.06" height="8" fill="#3178c6"><title>TypeScript</title></rect>
+    <rect x="206.54" y="52" width="28.50" height="8" fill="#336790"><title>PLpgSQL</title></rect>
+    <rect x="235.05" y="52" width="12.08" height="8" fill="#3572A5"><title>Python</title></rect>
+    <rect x="247.13" y="52" width="11.01" height="8" fill="#e34c26"><title>HTML</title></rect>
+    <rect x="258.13" y="52" width="7.52" height="8" fill="#7355dd"><title>C#</title></rect>
+    <rect x="265.65" y="52" width="5.29" height="8" fill="#89e051"><title>Shell</title></rect>
+    <rect x="270.94" y="52" width="5.01" height="8" fill="#663399"><title>CSS</title></rect>
     <circle cx="29" cy="81" r="5" fill="#f1e05a"/>
-    <text x="40" y="86" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">47.5%</tspan></text>
+    <text x="40" y="86" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">47.4%</tspan></text>
     <circle cx="159" cy="81" r="5" fill="#3178c6"/>
-    <text x="170" y="86" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">24.8%</tspan></text>
+    <text x="170" y="86" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">25.0%</tspan></text>
     <circle cx="29" cy="105" r="5" fill="#336790"/>
     <text x="40" y="110" font-size="12" fill="#c9d1d9">PLpgSQL <tspan fill="#8b949e">11.3%</tspan></text>
     <circle cx="159" cy="105" r="5" fill="#3572A5"/>
